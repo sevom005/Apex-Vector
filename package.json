@@ -1,0 +1,25 @@
+{
+  "name": "apex-vector",
+  "version": "1.0.0",
+  "description": "APEX VECTOR — 100% Procedural 3D Jet Fighter Combat Game",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "lint:lines": "node scripts/check-line-limits.mjs",
+    "test": "vitest run",
+    "test:stress": "vitest run tests/stress5v5.test.ts"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "playwright-core": "^1.65.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8",
+    "vitest": "^5.1.2"
+  }
+}
